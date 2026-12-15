@@ -2,6 +2,8 @@
 
 Play-money prediction market for Tiger Inn, a Princeton eating club. It was built for ECE/COS 473 (Elements of Tokenized Finance), Fall 2026. Members create markets, trade against a logarithmic market scoring rule (LMSR), and resolve them with a photo, a dispute window, and administrator review.
 
+The original development history is in a private repository and is available to course staff on request.
+
 ## Stack
 
 - Next.js 16, React 19, TypeScript
